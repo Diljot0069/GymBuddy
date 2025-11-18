@@ -130,7 +130,7 @@ export default function HomePage() {
               className="mt-4 text-lg text-gray-400 max-w-2xl mx-auto"
               variants={fadeIn}
             >
-              PulseLink is more than just workouts. It's your complete fitness companion.
+              GymBuddy is more than just workouts. It's your complete fitness companion.
             </motion.p>
             <motion.div 
               className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"
@@ -247,7 +247,7 @@ export default function HomePage() {
             className="mt-4 text-lg text-gray-300"
             variants={fadeIn}
           >
-            Input your height, weight, and fitness goal (bulk, cut, or maintain), and PulseLink will generate a tailored workout and diet suggestion. Our upcoming AI agent will provide instant, expert-level advice on demand.
+            Input your height, weight, and fitness goal (bulk, cut, or maintain), and GymBuddy will generate a tailored workout and diet suggestion. Our upcoming AI agent will provide instant, expert-level advice on demand.
           </motion.p>
           <motion.div variants={fadeIn}>
             <Link to="/login" className="mt-8 inline-block bg-[#00ff85] text-black font-bold py-3 px-8 rounded-md text-lg hover:transform hover:-translate-y-1 hover:shadow-xl hover:shadow-[#00ff85]/30 transition-all">
@@ -260,7 +260,7 @@ export default function HomePage() {
       {/* --- Footer --- */}
       <footer className="py-10 bg-[#0c0c0c] border-t border-gray-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center text-center">
-          <p className="text-gray-400 mb-4 sm:mb-0">&copy; 2025 PulseLink. All Rights Reserved.</p>
+          <p className="text-gray-400 mb-4 sm:mb-0">&copy; 2025 GymBuddy. All Rights Reserved.</p>
           <div className="flex space-x-6">
             <a href="#" className="text-gray-400 hover:text-[#00ff85] transition-colors"><Icon className="fab fa-twitter text-xl" /></a>
             <a href="#" className="text-gray-400 hover:text-[#00ff85] transition-colors"><Icon className="fab fa-instagram text-xl" /></a>
